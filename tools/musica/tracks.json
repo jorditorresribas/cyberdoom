@@ -1,0 +1,14 @@
+[
+ ["t01_neon_assault",   110, 11, 3.0, "80s analog synthesizer lead melody, dark synthwave, pulsing arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 118 bpm"],
+ ["t02_chrome_hunt",    110, 22, 5.0, "menacing 80s analog synthesizer lead melody, dark synthwave, fast pulsing arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, tense, 126 bpm"],
+ ["t03_night_chase",    110, 33, 3.0, "heroic 80s analog synthesizer lead melody, dark synthwave chase, rapid sequenced arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 138 bpm"],
+ ["t04_reese_district", 110, 44, 5.0, "mysterious 80s analog synthesizer lead melody in minor key, dark synthwave, slow pulsing arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 104 bpm"],
+ ["t05_overdrive",      110, 55, 3.0, "epic soaring 80s analog synthesizer lead melody, dark synthwave, driving arpeggiator, distorted synth bass, lush analog pads, cyberpunk, electronic drums in the background, 132 bpm"],
+ ["t06_glitch_core",    110, 66, 5.0, "melancholic 80s analog synthesizer lead melody, dark synthwave, glittering arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 112 bpm"],
+ ["t07_black_ice",      110, 77, 3.0, "cold sinister 80s analog synthesizer lead melody, dark synthwave, icy pulsing arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 122 bpm"],
+ ["t08_kill_switch",    110, 88, 5.0, "intense dramatic 80s analog synthesizer lead melody, dark synthwave boss fight, fast arpeggiator, choir pads, deep synth bass, cyberpunk, electronic drums in the background, 148 bpm"],
+ ["t09_rain_protocol",  110, 99, 3.0, "brooding 80s analog synthesizer lead melody, dark synthwave, gentle arpeggiator, lush analog pads, rain soaked neon streets, deep synth bass, electronic drums in the background, 96 bpm"],
+ ["t10_data_storm",     110, 111, 5.0, "energetic 80s analog synthesizer lead melody, dark synthwave, acid arpeggiator, lush analog pads, deep synth bass, cyberpunk, electronic drums in the background, 130 bpm"],
+ ["title_skyline",       70, 121, 4.0, "slow cinematic 80s analog synthesizer melody, dark ambient synthwave, evolving lush analog pads, soft arpeggiator, deep synth bass drones, Blade Runner atmosphere, no drums, 80 bpm"],
+ ["inter_afterglow",     50, 131, 4.0, "calm 80s analog synthesizer melody, dark synthwave, soft pulsing arpeggiator, warm lush analog pads, neon night, relaxed, 90 bpm"]
+]

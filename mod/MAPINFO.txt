@@ -1,0 +1,26 @@
+GameInfo
+{
+	AddEventHandlers = "CyberHandler"
+	StatusBarClass = "CyberStatusBar"
+	// Menús neón
+	ForceTextInMenus = true
+	MenuDelegateClass = "CyberMenuDelegate"
+	DimColor = "08 02 18"
+	DimAmount = 0.82
+	BlurAmount = 0.7
+	MenuFontColor_Title = "NeonMagenta"
+	MenuFontColor_Label = "NeonWhite"
+	MenuFontColor_Value = "NeonCyan"
+	MenuFontColor_Action = "NeonDim"
+	MenuFontColor_Header = "NeonCyan"
+	MenuFontColor_Highlight = "NeonMagenta"
+	MenuFontColor_Selection = "NeonMagenta"
+	MenuSliderColor = "NeonMagenta"
+	MenuSliderBackColor = "NeonDim"
+	// Pantalla de estadísticas entre niveles
+	Statscreen_MapNameFont = "BigFont", "NeonWhite"
+	Statscreen_FinishedFont = "BigFont", "NeonMagenta"
+	Statscreen_EnteringFont = "BigFont", "NeonMagenta"
+	Statscreen_ContentFont = "BigFont", "NeonCyan"
+	Statscreen_AuthorFont = "SmallFont", "NeonDim"
+}

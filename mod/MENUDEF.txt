@@ -1,0 +1,47 @@
+// CyberDoom — menús estilo neón
+DEFAULTLISTMENU
+{
+	Font "BigUpper", "NeonCyan", "NeonMagenta"
+	Selector "CYSEL", -26, -1
+	LineSpacing 20
+}
+
+LISTMENU "MainMenu"
+{
+	Selector "graphics/cynone.png", 0, 0
+	LineSpacing 19
+	Position 160, 96
+	CyberItem "NEW GAME",  "n", "PlayerclassMenu"
+	CyberItem "OPTIONS",   "o", "OptionsMenu"
+	CyberItem "LOAD GAME", "l", "LoadGameMenu"
+	CyberItem "SAVE GAME", "s", "SaveGameMenu"
+	CyberItem "QUIT",      "q", "QuitMenu"
+}
+
+LISTMENU "MainMenuTextOnly"
+{
+	Selector "graphics/cynone.png", 0, 0
+	LineSpacing 19
+	Position 160, 96
+	CyberItem "NEW GAME",  "n", "PlayerclassMenu"
+	CyberItem "OPTIONS",   "o", "OptionsMenu"
+	CyberItem "LOAD GAME", "l", "LoadGameMenu"
+	CyberItem "SAVE GAME", "s", "SaveGameMenu"
+	CyberItem "QUIT",      "q", "QuitMenu"
+}
+
+LISTMENU "SkillMenu"
+{
+	Font "BigUpper", "NeonCyan", "NeonMagenta"
+	Selector "CYSEL", -26, -1
+	LineSpacing 18
+	Position 48, 63
+}
+
+LISTMENU "EpisodeMenu"
+{
+	Font "BigUpper", "NeonCyan", "NeonMagenta"
+	Selector "CYSEL", -26, -1
+	LineSpacing 18
+	Position 48, 63
+}

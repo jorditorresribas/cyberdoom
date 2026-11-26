@@ -1,0 +1,4 @@
+// CyberDoom — ajustes (consola: cyber_pp 0/1, cyber_quality 0/1/2)
+user bool cyber_pp = true;      // postprocesado neón on/off
+user int  cyber_quality = 1;    // 0 = solo color, 1 = + bordes neón (recomendado), 2 = + glow propio (caro)
+server int cyber_reflect = 0;   // suelo mojado: 0 = no, 1 = solo zonas muy iluminadas, 2 = todo (caro). Se aplica al cargar mapa

@@ -1,0 +1,9 @@
+// CyberDoom — postprocesado de escena (antes del HUD)
+HardwareShader PostProcess scene
+{
+	Name "cyber"
+	Shader "shaders/cyber.fp" 330
+	Uniform float timer
+	Uniform float quality
+	Enabled
+}

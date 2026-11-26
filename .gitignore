@@ -1,0 +1,16 @@
+# Nunca subir: motor, WADs, configuración local, builds, material de referencia
+GZDoom.app/
+*.wad
+gzdoom.ini
+*.ini.bak*
+cyberdoom.pk3
+*.pk3
+/shots/
+behance/
+/dl/
+/musica/
+tools/*.ttf
+*.bak
+*-bak
+*descartado*
+.DS_Store

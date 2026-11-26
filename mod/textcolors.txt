@@ -1,0 +1,32 @@
+NeonCyan
+{
+	#3FC8D8 #B8FDFF
+Console:
+	#3FC8D8 #B8FDFF 0 256
+Flat:
+	#22F0FF
+}
+NeonMagenta
+{
+	#C0109A #FF8CEB
+Console:
+	#C0109A #FF8CEB 0 256
+Flat:
+	#FF2BD6
+}
+NeonDim
+{
+	#5C6E8C #C8D8F0
+Console:
+	#5C6E8C #C8D8F0 0 256
+Flat:
+	#8FA8C8
+}
+NeonWhite
+{
+	#9AA8C0 #FFFFFF
+Console:
+	#9AA8C0 #FFFFFF 0 256
+Flat:
+	#F2F6FF
+}

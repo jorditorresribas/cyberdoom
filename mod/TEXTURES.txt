@@ -1,0 +1,36 @@
+graphic CYSEL, 120, 104
+{
+	XScale 6.0
+	YScale 6.0
+	Patch "graphics/cysel.png", 0, 0
+}
+graphic TITLEPIC, 1536, 800
+{
+	XScale 4.0
+	YScale 4.0
+	Patch "graphics/titlehd.png", 0, 0
+}
+graphic INTERPIC, 1536, 800
+{
+	XScale 4.0
+	YScale 4.0
+	Patch "graphics/interhd.png", 0, 0
+}
+texture SKY1, 1024, 512
+{
+	XScale 4.0
+	YScale 4.0
+	Patch "graphics/sky1hd.png", 0, 0
+}
+texture SKY2, 1024, 512
+{
+	XScale 4.0
+	YScale 4.0
+	Patch "graphics/sky2hd.png", 0, 0
+}
+texture SKY3, 1024, 512
+{
+	XScale 4.0
+	YScale 4.0
+	Patch "graphics/sky3hd.png", 0, 0
+}
