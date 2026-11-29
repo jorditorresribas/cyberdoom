@@ -1,0 +1,5 @@
+# Language stats on GitHub: the project is the GZDoom mod (ZScript + GLSL shaders).
+# GitHub labels .zs files as ZenScript; here they are GZDoom ZScript.
+# The website and the asset-generation tools are left out of the count.
+site/** linguist-detectable=false
+tools/** linguist-detectable=false
