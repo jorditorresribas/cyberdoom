@@ -1,5 +1,7 @@
 # CyberDoom — neon cyberpunk overhaul for Freedoom (GZDoom)
 
+**Website:** https://jorditorresribas.github.io/cyberdoom/ · **Download:** [latest release](https://github.com/jorditorresribas/cyberdoom/releases/latest)
+
 A visual + audio overhaul mod that turns [Freedoom](https://freedoom.github.io/) into a neon, cyan/magenta cyberpunk night — running locked at 60 fps on a 2015 MacBook Pro.
 
 | Original Freedoom | CyberDoom |

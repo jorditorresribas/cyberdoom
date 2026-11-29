@@ -14,3 +14,4 @@ tools/*.ttf
 *-bak
 *descartado*
 .DS_Store
+site/img/
